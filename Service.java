@@ -9,8 +9,7 @@ import java.util.List;
  */
 public class Service {
     String id;
-    List<InPort> inPorts = new ArrayList<>();
-    List<OutPort> outPorts = new ArrayList<>();
+    List<Port> ports = new ArrayList<>();
     
     public Service(String id) {
         this.id = id;
