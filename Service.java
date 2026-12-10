@@ -19,16 +19,12 @@ public class Service {
         return this.id;
     }
     
-    public List<InPort> getInPorts() {
-        return this.inPorts;
+    public List<Port> getPorts() {
+        return this.ports;
     }
     
     public void addInPort(InPort inP){
         this.inPorts.add(inP);
-    }
-    
-    public List<OutPort> getOutPorts() {
-        return this.outPorts;
     }
     
     public void addOutPort(OutPort outP){
