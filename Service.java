@@ -23,11 +23,11 @@ public class Service {
         return this.ports;
     }
     
-    public void addInPort(InPort inP){
-        this.inPorts.add(inP);
-    }
-    
-    public void addOutPort(OutPort outP){
-        this.outPorts.add(outP);
+    public void addPort(Port port){
+        if (ports.size() < 2) { // no more than 2 ports
+            ports.add(port);
+        } else {
+            throw new IllegalStateException("Maximum 2 ports allowed");
+        }
     }
 }
